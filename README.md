@@ -88,10 +88,7 @@ Excel---Road-Accident/
 
 ### Main Dashboard
 
-```markdown
 ![Dashboard](Images/Dashboard.png)
-```
-
 ---
 
 ## 📊 Excel Features Used
