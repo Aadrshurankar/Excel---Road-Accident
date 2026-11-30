@@ -1,155 +1,69 @@
-# 🚦 Road Accident Analysis Dashboard (Microsoft Excel)
+<div align="center">
 
-## 📌 Overview
+# 🚦 Road Accident Analysis Dashboard
 
-This project is an interactive **Road Accident Analysis Dashboard** built entirely in **Microsoft Excel**. It converts raw road accident data into meaningful visual insights using Excel's data analysis and dashboarding features.
+### Explore accident and casualty patterns in Microsoft Excel.
 
-The dashboard helps analyze accident trends, casualty statistics, vehicle involvement, road conditions, and monthly performance, enabling data-driven decision-making.
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-Dashboard-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Analysis](https://img.shields.io/badge/Project-Road%20Safety-EA8A18?style=for-the-badge)
+![Workbook](https://img.shields.io/badge/Format-Interactive%20Workbook-315A9B?style=for-the-badge)
 
----
-
-## 🎯 Project Objectives
-
-- Clean and prepare raw accident data.
-- Analyze accident severity and casualty distribution.
-- Identify accident trends over time.
-- Compare accidents by vehicle type and road conditions.
-- Build an interactive dashboard for easy analysis.
+</div>
 
 ---
 
-## 🛠️ Tools & Technologies
+## 📊 Dashboard preview
 
-- Microsoft Excel
-- Power Query
-- Pivot Tables
-- Pivot Charts
-- Slicers
-- Timeline
-- Conditional Formatting
-- Excel Formulas
-  - SUMIFS
-  - COUNTIFS
-  - IF
-  - XLOOKUP / VLOOKUP
-  - INDEX-MATCH
+![Road Accident Analysis Dashboard](Images/Dashboard.png)
 
----
+## 📌 Project overview
 
-## 📊 Dashboard KPIs
+This Excel dashboard summarizes road accident data to help explore casualty totals, accident severity, vehicle involvement, monthly patterns, and road conditions. Interactive slicers and timeline filters make it possible to focus on a specific location, time period, or road context.
 
-- 🚗 Total Accidents
-- 👥 Total Casualties
-- ❌ Fatal Casualties
-- ⚠️ Serious Casualties
-- ✅ Slight Casualties
+## 🔎 What the dashboard covers
 
----
+| View | Questions it helps explore |
+| --- | --- |
+| **Severity** | How are fatal, serious, and slight casualties distributed? |
+| **Vehicle type** | Which vehicle groups account for more casualties? |
+| **Time** | How do monthly accident and casualty patterns change? |
+| **Road conditions** | How do road type and surface relate to casualties? |
+| **Location and lighting** | How do urban/rural areas and light conditions compare? |
 
-## 📈 Dashboard Analysis
+## 🛠️ Excel skills used
 
-- Monthly Accident Trend
-- Casualties by Vehicle Type
-- Casualties by Road Type
-- Casualties by Road Surface
-- Urban vs Rural Analysis
-- Day vs Night Analysis
-- Interactive Filters using Slicers
+- Data cleaning and preparation with Power Query
+- Pivot tables and pivot charts
+- KPI cards and conditional formatting
+- Slicers and timeline filters
+- Excel formulas including SUMIFS, COUNTIFS, IF, and lookup functions
 
----
+## 📂 Project files
 
-## 💡 Key Insights
+| File | Purpose |
+| --- | --- |
+| [Road Accident Data.xlsx](Road%20Accident%20Data.xlsx) | Main dashboard and analysis workbook |
+| [Row data.xlsx](Row%20data.xlsx) | Accident-level source records |
+| [Road Accident Data.docx](Road%20Accident%20Data.docx) | Project notes/documentation |
+| [Images](Images) | Dashboard and supporting visuals |
 
-- Identified the vehicle categories involved in the highest number of accidents.
-- Compared accident severity across different road conditions.
-- Analyzed monthly accident trends.
-- Compared urban and rural accident distributions.
-- Built an interactive dashboard for quick business insights.
+## 🚀 Explore the dashboard
 
----
+1. Download or clone this repository.
+2. Open **Road Accident Data.xlsx** in Microsoft Excel.
+3. Use the slicers and timeline to filter the dashboard.
+4. Review **Row data.xlsx** for the source records.
 
-## 📂 Project Structure
+## 👤 About
 
-```
-Excel---Road-Accident/
-│
-├── Images/
-│   ├── Dashboard.png
-│   └── Dashboard2.png
-│
-├── Road Accident Data.xlsx
-├── Row data.xlsx
-├── README.md
-```
+Created by **Aadrsh Urankar** as an Excel dashboard and data-analysis project.
+
+[GitHub profile](https://github.com/Aadrshurankar) · [LinkedIn](https://www.linkedin.com/in/aadrsh-ur-ankar777/)
 
 ---
 
-## 📸 Dashboard Preview
+<div align="center">
 
-### Main Dashboard
+**Road data → clearer safety patterns** 🚘
 
-![Dashboard](Images/Dashboard.png)
----
-
-## 📊 Excel Features Used
-
-- Data Cleaning
-- Power Query
-- Pivot Tables
-- Pivot Charts
-- KPI Cards
-- Slicers
-- Timeline Filters
-- Interactive Dashboard
-- Data Visualization
-
----
-
-## 📚 Skills Demonstrated
-
-- Data Cleaning
-- Data Analysis
-- Data Visualization
-- Dashboard Design
-- Business Intelligence
-- Microsoft Excel
-- Reporting
-- Analytical Thinking
-
----
-
-## 🚀 Learning Outcomes
-
-This project helped me improve my skills in:
-
-- Data Cleaning
-- Excel Dashboard Development
-- Business Reporting
-- Interactive Data Visualization
-- KPI Reporting
-- Dashboard Design
-- Problem Solving
-
----
-
-## 📌 Future Improvements
-
-- Add Power BI version of the dashboard.
-- Include SQL analysis using the same dataset.
-- Automate dashboard refresh with Power Query.
-- Add predictive analysis using Python.
-
----
-
-## 👨‍💻 Author
-
-**Aadrsh Urankar**
-
-### Connect with Me
-
-- GitHub: https://github.com/Aadrshurankar
-- LinkedIn: https://www.linkedin.com/in/aadrsh-urankar777/
-
----
-
-## ⭐ If you found this project useful, don't forget to Star this repository.
+</div>
